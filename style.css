@@ -1,0 +1,678 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+.Home-Section .navbar {
+  background-color: rgb(57, 51, 79) !important;
+}
+.navbar .nav-link {
+  color: white !important;
+}
+.navbar .nav-link:hover{
+    color: red !important;
+}
+.Home-Text{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(57, 51, 79);
+    height: 100vh;
+    width: 100%;
+    padding-top: 100px;
+}
+.Home-Text-h1{
+    font-size: 65px;
+    color: white;
+    margin-left: 80px;
+}
+.Home-Text-p{
+    color: white;
+    margin-top: 30px;
+    font-weight: 600;
+    margin-left: 80px;
+}
+.Home-Text-btn{
+    background-color: rgb(222, 169, 129);
+    color:rgb(57, 51, 79);
+    padding: 12px 35px;
+    border: none;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+.Home-Text-img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin-right: 80px;
+}
+/* ----------------------------About-Section--------------------------------- */
+
+#About-Section{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(225, 235, 237);
+    padding-top: 120px;
+}
+.About-img{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+.About-h1{
+    font-weight: 600;
+}
+.About-p{
+    font-weight: 500;
+    margin-top: 30px;
+    line-height: 25px;
+    font-size: 20px;
+}
+.About-Section-btn{
+    background-color: rgb(222, 169, 129);
+    color:rgb(57, 51, 79);
+    padding: 12px 35px;
+    border: none;
+    margin-top: 30px;
+} 
+/* ---------------------------Coaching-Section------------------------*/
+
+#Coaching-Section{
+    background-color: rgb(222, 169, 129);
+    padding-top: 120px;
+    height: 350px;
+}
+.Coaching-h1{
+    text-align: center;
+}
+.Coaching-p{
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 600;
+}
+.Coaching-btn{
+    display: block;
+    margin: 40px auto;
+    padding: 12px 35px;
+    background-color: rgb(57, 51, 79);
+    color: white;
+    border: none;
+}
+/* -------------------Store-Section----------------------- */
+
+#Store-Section{
+    background-color: rgb(225, 235, 237);
+}
+.Store-h1{
+    padding-top: 100px;
+    margin-left: 70px;
+    font-weight: 500;
+    font-size: 45px;
+}
+.Store-Container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.Store-img{
+    margin-top:30px;
+}
+.Store-h2{
+    font-weight: 400;
+    margin-top: 20px;
+}
+.Store-p{
+    margin-top: 30px;
+    line-height: 22px;
+}
+.Store-h5{
+    margin-top: 30px;
+}
+/* ---------------------------Testimonials-Section--------------------- */
+
+ section#testimonials {
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    section#testimonials h2 {
+      font-size: 30px;
+      color: #081B4B;
+      margin-bottom: 50px;
+    }
+
+    .slider {
+      position: relative;
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      background: rgb(57, 51, 79);
+      color: #fff;
+      border-radius: 20px;
+      padding: 80px 60px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      overflow: hidden;
+    }
+
+    .slide {
+      display: none;
+      animation: fade 0.7s ease-in-out;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide p {
+      font-size: 18px;
+      line-height: 1.8;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      color: #f1f1f1;
+    }
+
+    .slide img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 15px;
+    }
+
+    .slide h3 {
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .slide span {
+      font-size: 15px;
+      color: #ccc;
+    }
+
+    /* Navigation buttons */
+    .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.1);
+      border: 2px solid rgba(255,255,255,0.4);
+      color: #fff;
+      font-size: 30px;
+      cursor: pointer;
+      padding: 10px 16px;
+      border-radius: 50%;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .prev:hover, .next:hover {
+      background: rgba(255,255,255,0.3);
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .prev { left: 25px; }
+    .next { right: 25px; }
+
+    @media (max-width: 768px) {
+      .slider {
+        padding: 50px 30px;
+      }
+      .slide p {
+        font-size: 16px;
+      }
+    }
+/* -----------------Events-Section------------------- */
+
+#Events-Section{
+    background-color: rgb(225, 235, 237);
+    padding-top: 80px;
+}
+.Events-h1{
+    margin-left: 60px;
+}
+.Event-Card{
+    background-color: rgb(201, 208, 209);
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px auto;
+    padding: 20px 30px;
+}
+.Events-h2{
+    padding-top: 30px;
+    margin-left: 40px;
+    font-weight: 400;
+}
+.Events-p{
+    padding-top: 20px;
+    margin-left: 40px;
+}
+.Event-btn{
+    background-color: rgb(222, 169, 129);
+    color:rgb(57, 51, 79);
+    padding: 12px 35px;
+    border: none;
+    margin-right: 40px;
+}
+.Event-Card-2{
+    background-color: rgb(30, 75, 82);
+    color: white;
+     width: 90%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px auto;
+    padding: 20px 30px;
+}
+.Event-Card-3{
+    background-color: rgb(57, 51, 79);
+    color: white;
+     width: 90%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px auto;
+    padding: 20px 30px;
+}
+/* -----------------Appointment-Section------------------- */
+#Appointment-Section{
+    background-color:rgb(222, 169, 129);
+    padding-top: 120px;
+    height: 350px;
+}
+.Appointment-h1{
+    text-align: center;
+    color: black;
+}
+.Appointment-btn{
+     display: block;
+    margin: 40px auto;
+    padding: 12px 35px;
+    background-color: rgb(57, 51, 79);
+    color: white;
+    border: none;
+}
+/* ------------------Blog-Section-------------------- */
+
+#Blog-Section{
+    background-color: rgb(225, 235, 237);
+    padding-top: 80px;
+}
+.Blog-h1{
+    margin-left: 75px;
+    color: black;
+}
+.Blogs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.Blogs-img{
+    width: 100%;
+    max-width: 370px;
+    height: auto;
+}
+.Blog-h4{
+    font-weight: 400;
+    margin-top: 20px;
+}
+.Blog-p{
+    margin-top: 20px;
+    color: black;
+}
+.Blog-h5{
+    font-weight: 300;
+}
+/* -------------------Contact-Section-------------- */
+
+#Contact-Section{
+    background-color: rgb(225, 235, 237);
+    padding-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.Contact-h1{
+    color: black;
+}
+.Contact-p{
+    color: rgb(100, 98, 120);
+    margin-top: 20px;
+}
+ #Name {
+  display: block;
+  width: 450px;
+  padding: 10px 20px;
+  background-color: rgb(201, 208, 209);
+  border:none;
+}
+#Phone {
+  display: block;
+  width: 450px;
+  padding: 10px 20px;
+  background-color: rgb(201, 208, 209);
+  border: none;
+  margin-top: 20px;
+}
+.Contact-btn{
+    width: 450px;
+    height: 45px;
+    background-color: rgb(222, 169, 129);
+    color: rgb(57, 51, 79);
+    border: none;
+    margin-top: 40px;
+}
+.Contact-img{
+    width: 100%;
+    max-width: 700px;
+}
+/* ----------------Follow--------------- */
+#Follow{
+    background-color: rgb(225, 235, 237) ;
+    padding-top: 60px;
+}
+.Follow-h1{
+    color: black;
+    text-align: center;
+}
+.Follow-p{
+    text-align: center;
+    color: rgb(57, 51, 79);
+    margin-top: 30px;
+}
+/* ---------------Footer--------------- */
+
+#Footer{
+    background-color: rgb(57, 51, 79);
+    padding-top: 40px;
+}
+#Footer ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 30px;
+    list-style: none;
+}
+#Footer li a{
+    color: white;
+}
+#Footer li a:hover{
+    color: red;
+}
+#Footer-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+#Footer-h5{
+    color: white;
+}
+/* -----------------Media-Queries-------------- */
+/* ===========================================
+   🌍 FULL RESPONSIVE DESIGN (1140px → 300px)
+   =========================================== */
+
+/* /* --- For screens below 1140px --- */
+ @media (max-width: 1140px) {
+  .Home-Text {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    padding: 100px 20px;
+  }
+  .Home-Text-left {
+    margin-left: 0;
+  }
+  .Home-Text-h1 {
+    font-size: 50px;
+    margin-left: 0;
+  }
+  .Home-Text-p,
+  .Home-Text-btn {
+    margin-left: 0;
+  }
+  .Home-Text-img {
+    margin: 40px 0 0;
+    max-width: 400px;
+  }
+
+  #About-Section {
+    flex-direction: column;
+    text-align: center;
+    padding: 80px 20px;
+  }
+  .About-right {
+    margin-top: 40px;
+  }
+
+  #Store-Section .Store-Container {
+    flex-direction: column;
+  }
+  .Store-Content {
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  #Events-Section .Event-Card,
+  #Events-Section .Event-Card-2,
+  #Events-Section .Event-Card-3 {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  #Contact-Section {
+    flex-direction: column;
+    text-align: center;
+  }
+  #Name, #Phone, .Contact-btn {
+    width: 90%;
+  }
+  .Contact-img {
+    max-width: 400px;
+    margin-top: 40px;
+  }
+}
+
+
+@media (max-width: 992px) {
+  .Home-Text-h1 {
+    font-size: 42px;
+  }
+  .Store-h1,
+  .Blog-h1,
+  .Events-h1 {
+    text-align: center;
+    margin-left: 0;
+  }
+  .Blogs {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .Home-Text-h1 {
+    font-size: 36px;
+  }
+  .Home-Text-p {
+    font-size: 16px;
+  }
+  .Coaching-h1 {
+    font-size: 28px;
+  }
+  .Coaching-p {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+  #Appointment-Section {
+    height: auto;
+    padding: 80px 20px;
+  }
+  .Appointment-h1 {
+    font-size: 28px;
+  }
+  #Footer ul {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .Home-Text-h1 {
+    font-size: 30px;
+  }
+  .Home-Text-p {
+    font-size: 14px;
+  }
+  .Home-Text-btn {
+    padding: 10px 25px;
+  }
+
+  .About-p {
+    font-size: 16px;
+  }
+
+  .Store-h1 {
+    font-size: 28px;
+  }
+  .Store-p {
+    font-size: 15px;
+  }
+
+  .Events-h2 {
+    font-size: 18px;
+  }
+  .Event-btn {
+    width: 80%;
+  }
+
+  .Blogs-img {
+    max-width: 300px;
+    display: block;
+    margin: 0 auto;
+  }
+  .Blog-h4{
+    text-align: center;
+  }
+  .Blog-h5{
+    text-align: center;
+  }
+  .Contact-h1 {
+    font-size: 26px;
+  }
+  .Contact-btn {
+    width: 90%;
+  }
+
+  #Footer ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  #Footer-div {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 400px) {
+  .Home-Text-h1 {
+    font-size: 25px;
+  }
+  .Home-Text-p {
+    font-size: 13px;
+  }
+  .Store-h2 {
+    font-size: 20px;
+  }
+  .Store-p {
+    font-size: 14px;
+  }
+  .Event-btn {
+    width: 95%;
+  }
+  .Contact-h1 {
+    font-size: 22px;
+  }
+}
+
+
+@media (max-width: 300px) {
+  body {
+    padding: 0;
+    margin: 0;
+  }
+
+  .Home-Text {
+    padding: 60px 10px;
+  }
+  .Home-Text-h1 {
+    font-size: 20px;
+  }
+  .Home-Text-p {
+    font-size: 12px;
+  }
+  .Home-Text-btn {
+    padding: 8px 20px;
+    font-size: 12px;
+  }
+  .Home-Text-img {
+    max-width: 250px;
+  }
+
+  .About-p {
+    font-size: 13px;
+  }
+
+  .Store-h1 {
+    font-size: 22px;
+  }
+  .Store-p {
+    font-size: 13px;
+  }
+
+  .Blogs-img {
+    max-width: 250px;
+    display: block;
+    margin: 0 auto;
+  }
+  .Blog-h4{
+    text-align: center;
+  }
+  .Blog-h5{
+    text-align: center;
+  }
+  .Contact-h1 {
+    font-size: 20px;
+  }
+  .Contact-btn {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+
+  #Footer ul {
+    flex-direction: column;
+    gap: 6px;
+  }
+  #Footer-div p {
+    font-size: 12px;
+  }
+} 
